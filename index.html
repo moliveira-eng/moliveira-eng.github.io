@@ -32,10 +32,14 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <figure class="hero-media">
-        <img src="assets/media/aircraft-sunset.jpg"
-             srcset="assets/media/aircraft-sunset-768.jpg 768w, assets/media/aircraft-sunset.jpg 1536w"
-             sizes="100vw" alt="An aircraft silhouetted against the setting sun"
-             width="1536" height="1024" fetchpriority="high">
+        <picture>
+          <source media="(max-width: 760px)"
+                  srcset="assets/media/aircraft-sunset-navy-768.jpg 768w, assets/media/aircraft-sunset-navy-2100.jpg 2100w"
+                  sizes="100vw">
+          <img src="assets/media/aircraft-sunset-navy-2100.jpg"
+               alt="An aircraft silhouetted against the setting sun"
+               width="2100" height="1500" fetchpriority="high">
+        </picture>
       </figure>
       <div class="shell hero-layout">
         <div class="hero-copy">

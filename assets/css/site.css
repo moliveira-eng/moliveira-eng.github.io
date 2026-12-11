@@ -259,7 +259,7 @@ h3 { font-size: clamp(1.25rem, 1.05rem + .65vw, 1.9rem); }
       animation-timeline: view();
       animation-range: entry 0% cover 27%;
     }
-    @keyframes hero-drift { from { transform: scale(1.015); } to { transform: scale(1.045) translateY(1.8%); } }
+    @keyframes hero-drift { from { transform: none; } to { transform: translateY(1.8%); } }
     @keyframes figure-reveal { from { opacity: .7; translate: 0 9px; } to { opacity: 1; translate: 0 0; } }
   }
 }

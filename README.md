@@ -50,7 +50,9 @@ To replace a decorative project card drawing on the homepage, edit the card’s 
 
 ### Change the homepage image
 
-The hero in `index.html` points to a full-size image and a 768-pixel version for smaller screens. To change it, replace both files in `assets/media/` or update the `src` and `srcset` paths. If you have only one version of the new photograph, update `src` and remove `srcset` and `sizes`. Update the alternative text, caption and dimensions to match. Wide screens crop the image using `object-position` in the stylesheet. Portrait screens show the full width and blend the top and bottom edges into the surrounding colours, so the complete aircraft is visible.
+The hero in `index.html` uses the full-resolution 2100 × 1500 archive photograph on desktop. Its `<source>` element lets smaller screens choose a matching 768-pixel version. To change the photo, update the paths in `src` and `srcset`. If you have one version of the new photograph, update `src` and remove the `<source>` element. Update the alternative text, caption and dimensions to match. Wide screens crop the image using `object-position`. Portrait screens show the full width so the complete aircraft is visible.
+
+Cover photograph by Capt. Dana Potts, U.S. Navy, 8 August 2002. The desktop file is the [original public-domain photograph](https://commons.wikimedia.org/wiki/File:US_Navy_020808-N-1955P-001_An_F-14_Tomcat_figter_jet_in-flight_over_Afghanistan.jpg).
 
 ### Replace the CV or contact details
 
