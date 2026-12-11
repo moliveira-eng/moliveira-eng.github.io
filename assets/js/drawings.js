@@ -1,11 +1,11 @@
 // Decorative illustrations. Project photographs and drawings can be added in HTML.
 (() => {
   const palette = {
-    line: "#a99c98",
-    dim: "#80706e",
-    edge: "#d1c1b9",
-    red: "#e2857e",
-    fill: "#211d20",
+    line: "#aba7a0",
+    dim: "#7d776e",
+    edge: "#e0d6c6",
+    accent: "#f2ae60",
+    fill: "#24211e",
   };
 
   function path(ctx, points, { stroke = palette.line, fill, close = false, weight = 1 } = {}) {
@@ -26,7 +26,7 @@
     }
   }
 
-  function dot(ctx, [x, y], color = palette.red, radius = 2) {
+  function dot(ctx, [x, y], color = palette.accent, radius = 2) {
     ctx.beginPath();
     ctx.arc(x, y, radius, 0, Math.PI * 2);
     ctx.fillStyle = color;
@@ -44,12 +44,12 @@
     ];
     routes.forEach((route) => {
       path(ctx, route, { stroke: palette.dim });
-      dot(ctx, route[0], palette.red, 2.4);
+      dot(ctx, route[0], palette.accent, 2.4);
     });
     nodes.forEach(([x, y], index) => {
       const width = index === 3 ? 5 : 42;
       path(ctx, [[x-width, y-18], [x+width, y-18], [x+width, y+18], [x-width, y+18]], {
-        stroke: index === 0 || index === 3 ? palette.red : palette.line,
+        stroke: index === 0 || index === 3 ? palette.accent : palette.line,
         fill: palette.fill,
         close: true,
       });
@@ -59,7 +59,7 @@
       }
     });
     ctx.setLineDash([4, 5]);
-    path(ctx, [[99, 197], [508, 197]], { stroke: "#997877" });
+    path(ctx, [[99, 197], [508, 197]], { stroke: "#85796b" });
     ctx.setLineDash([]);
   }
 
@@ -72,17 +72,17 @@
     const outline = rectangular
       ? [[-173,-65], [168,-65], [168,59], [154,68], [-173,68]]
       : [[-142,-67], [124,-67], [149,-40], [149,59], [136,68], [-142,68]];
-    shape(outline.map(([x, y]) => [x, y+8]), { close: true, fill: "#261f23", stroke: palette.dim });
-    shape(outline, { close: true, fill: "#2b2327", stroke: palette.red, weight: 1.35 });
+    shape(outline.map(([x, y]) => [x, y+8]), { close: true, fill: "#28221d", stroke: palette.dim });
+    shape(outline, { close: true, fill: "#2c2721", stroke: palette.accent, weight: 1.35 });
     for (let i = 0; i < 10; i += 1) {
       const offset = (i - 4.5) * 8;
       const left = [-118, offset];
       const right = [105, offset + (i % 3 - 1) * 11];
-      shape([left, [-91 + i, offset], [-73 + i, offset + 13], [-31, offset + 13]], { stroke: i % 3 === 0 ? palette.red : palette.dim });
-      shape([[33, offset - 6], [62 + i * 2, offset - 6], [77 + i * 2, right[1]], right], { stroke: i % 3 === 0 ? palette.red : palette.dim });
+      shape([left, [-91 + i, offset], [-73 + i, offset + 13], [-31, offset + 13]], { stroke: i % 3 === 0 ? palette.accent : palette.dim });
+      shape([[33, offset - 6], [62 + i * 2, offset - 6], [77 + i * 2, right[1]], right], { stroke: i % 3 === 0 ? palette.accent : palette.dim });
       [left, right].forEach((point) => dot(ctx, project(point), palette.line, 1.8));
     }
-    rectangle(-33, -29, 68, 61, { stroke: palette.edge, fill: "#19181b" });
+    rectangle(-33, -29, 68, 61, { stroke: palette.edge, fill: "#1c1c1c" });
     rectangle(-24, -20, 50, 42, { stroke: palette.dim });
     rectangle(-111, -46, 26, 13, { stroke: palette.line, fill: palette.fill });
     rectangle(78, -48, 24, 17, { stroke: palette.line, fill: palette.fill });
@@ -90,11 +90,11 @@
     const holes = rectangular ? [[-156,-48], [152,-48], [151,51], [-156,51]] : [[-125,-50], [125,-42], [132,47], [-125,49]];
     holes.forEach((point) => {
       dot(ctx, project(point), palette.line, 4.2);
-      dot(ctx, project(point), "#141416", 2.8);
+      dot(ctx, project(point), "#101010", 2.8);
     });
     if (rectangular) {
-      rectangle(-163, -30, 25, 60, { fill: "#1d1b1e", stroke: palette.line });
-      for (let pin = -20; pin <= 20; pin += 10) dot(ctx, project([-150, pin]), palette.red, 2);
+      rectangle(-163, -30, 25, 60, { fill: "#201d1a", stroke: palette.line });
+      for (let pin = -20; pin <= 20; pin += 10) dot(ctx, project([-150, pin]), palette.accent, 2);
     }
   }
 
@@ -118,7 +118,7 @@
     path(ctx, [[110, baseline], [498, baseline]], { stroke: palette.dim });
     path(ctx, [[start, 69], [start, 170]], { stroke: palette.dim });
     ctx.setLineDash([]);
-    profile(.045, .15, palette.red);
+    profile(.045, .15, palette.accent);
     profile(.017, .103, palette.edge);
     dot(ctx, [start, baseline]);
     dot(ctx, [start + chord, baseline]);

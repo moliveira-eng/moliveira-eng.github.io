@@ -9,6 +9,7 @@ A static engineering portfolio built with HTML, CSS and JavaScript. Open `index.
 | `index.html` | Profile, contact links, skills, experience, CV links and project cards |
 | `projects/` | One HTML file per case study |
 | `assets/css/site.css` | Colours, typography and responsive layout |
+| `assets/fonts/` | Self-hosted WOFF2 fonts and their licenses |
 | `assets/js/site.js` | Mobile menu, project filters and copy-email button |
 | `assets/js/drawings.js` | Decorative illustrations for project cards and pages |
 | `assets/media/` | Home image and project photographs |
@@ -49,7 +50,7 @@ To replace a decorative project card drawing on the homepage, edit the card’s 
 
 ### Change the homepage image
 
-Replace `assets/media/rocket-launch.jpg` or point the hero image in `index.html` at a different file. Update the image’s alternative text and caption. The current image is an original generated launch illustration. Wide images with the subject on the right work well with the text at desktop widths. The crop is controlled by `object-position` in the stylesheet.
+Replace `assets/media/aircraft-sunset.jpg` or change the hero image path in `index.html`. Update the alternative text, caption and dimensions to match the replacement. Wide screens crop the image using `object-position` in the stylesheet. Portrait screens show the full width and blend the top and bottom edges into the surrounding colours, so the complete aircraft is visible.
 
 ### Replace the CV or contact details
 

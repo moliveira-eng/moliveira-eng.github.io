@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Miguel Oliveira, Aeronautical Engineering student at UBI and Avionics Team Lead at RUBI. Projects in flight electronics, systems architecture and aircraft design.">
-  <meta name="theme-color" content="#111214">
+  <meta name="theme-color" content="#101010">
   <title>Miguel Oliveira | Engineering Portfolio</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
   <script src="assets/js/site.js" defer></script>
   <script src="assets/js/drawings.js" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="home">
     <div class="shell header-layout">
@@ -31,24 +32,30 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <figure class="hero-media">
-        <img src="assets/media/rocket-launch.jpg" alt="Illustrative image of a research rocket lifting off at dusk" fetchpriority="high">
-        <figcaption class="eyebrow">Illustrative launch image</figcaption>
+        <img src="assets/media/aircraft-sunset.jpg" alt="An aircraft silhouetted against the setting sun" width="1016" height="677" fetchpriority="high">
       </figure>
       <div class="shell hero-layout">
         <div class="hero-copy">
           <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Aeronautical Engineering Portfolio</p>
           <h1 id="hero-title">Miguel Oliveira</h1>
+        </div>
+        <div class="hero-details">
           <p class="hero-intro">Aeronautical Engineering student at Universidade da Beira Interior and Avionics Team Lead at RUBI.</p>
           <div class="actions">
             <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
             <a class="button button-secondary" href="#cv">View CV <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <div class="hero-caption">
+          <a class="scroll-link eyebrow" href="#projects"><span aria-hidden="true">↓</span> Scroll</a>
+          <p class="eyebrow">Aircraft at sunset</p>
+        </div>
       </div>
     </section>
 
     <section class="shell page-section" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
+        <span class="section-index" aria-hidden="true">01</span>
         <h2 id="projects-title">Engineering projects</h2>
         <p>Flight electronics, propulsion test instrumentation and model aircraft design.</p>
       </div>
@@ -63,7 +70,10 @@
         <!-- NEW PROJECT: duplicate one article, replace its text and link, and add the corresponding HTML page in projects/. -->
         <article class="project-card" data-category="avionics">
           <a href="projects/rubi-avionics.html" aria-labelledby="project-avionics">
-            <div class="project-art" aria-hidden="true"><canvas data-drawing="architecture"></canvas></div>
+            <figure class="project-figure">
+              <div class="project-art" aria-hidden="true"><canvas data-drawing="architecture"></canvas></div>
+              <figcaption><span aria-hidden="true">Fig. 01</span> Illustrative system blocks</figcaption>
+            </figure>
             <div class="project-copy">
               <p class="eyebrow card-category">RUBI / Systems engineering</p>
               <h3 id="project-avionics">RUBI Avionics System Architecture</h3>
@@ -74,7 +84,10 @@
         </article>
         <article class="project-card" data-category="avionics">
           <a href="projects/flight-computer.html" aria-labelledby="project-flight-computer">
-            <div class="project-art" aria-hidden="true"><canvas data-drawing="computer"></canvas></div>
+            <figure class="project-figure">
+              <div class="project-art" aria-hidden="true"><canvas data-drawing="computer"></canvas></div>
+              <figcaption><span aria-hidden="true">Fig. 02</span> Illustrative circuit board</figcaption>
+            </figure>
             <div class="project-copy">
               <p class="eyebrow card-category">Embedded systems</p>
               <h3 id="project-flight-computer">Custom Flight Computer</h3>
@@ -85,7 +98,10 @@
         </article>
         <article class="project-card" data-category="electronics">
           <a href="projects/propulsion-pcb.html" aria-labelledby="project-pcb">
-            <div class="project-art" aria-hidden="true"><canvas data-drawing="pcb"></canvas></div>
+            <figure class="project-figure">
+              <div class="project-art" aria-hidden="true"><canvas data-drawing="pcb"></canvas></div>
+              <figcaption><span aria-hidden="true">Fig. 03</span> Illustrative circuit board</figcaption>
+            </figure>
             <div class="project-copy">
               <p class="eyebrow card-category">RUBI / Test electronics</p>
               <h3 id="project-pcb">Custom Propulsion PCB</h3>
@@ -96,7 +112,10 @@
         </article>
         <article class="project-card" data-category="aircraft">
           <a href="projects/dac-challenge.html" aria-labelledby="project-dac">
-            <div class="project-art" aria-hidden="true"><canvas data-drawing="airfoil"></canvas></div>
+            <figure class="project-figure">
+              <div class="project-art" aria-hidden="true"><canvas data-drawing="airfoil"></canvas></div>
+              <figcaption><span aria-hidden="true">Fig. 04</span> Illustrative airfoil profiles</figcaption>
+            </figure>
             <div class="project-copy">
               <p class="eyebrow card-category">Academic / Aircraft design</p>
               <h3 id="project-dac">DAC Challenge</h3>
@@ -110,7 +129,7 @@
 
     <section class="section-band" id="about" aria-labelledby="about-title">
       <div class="shell page-section split-section">
-        <div><h2 id="about-title">About me</h2><p class="about-location">Covilhã, Portugal</p></div>
+        <div><span class="section-index" aria-hidden="true">02</span><h2 id="about-title">About me</h2><p class="about-location">Covilhã, Portugal</p></div>
         <div class="section-content">
           <p class="lead">I’m an Aeronautical Engineering student working on flight electronics and instrumentation at RUBI, a student rocketry team.</p>
           <p>At Universidade da Beira Interior, I’ve used aerodynamic and parametric models to compare aircraft configurations. At RUBI, I lead three avionics team members and coordinate their PCB development work.</p>
@@ -127,7 +146,7 @@
     </section>
 
     <section class="shell page-section" id="skills" aria-labelledby="skills-title">
-      <div class="section-head"><h2 id="skills-title">Technical skills</h2></div>
+      <div class="section-head"><span class="section-index" aria-hidden="true">03</span><h2 id="skills-title">Technical skills</h2></div>
       <div class="skills-grid">
         <article class="skill"><h3>Electronics &amp; embedded systems</h3><p>PCB schematic design and development, STM32</p><ul class="tags"><li>KiCad</li><li>Altium Designer</li><li>C</li></ul></article>
         <article class="skill"><h3>Systems engineering</h3><p>Flight sensing, power distribution and telemetry requirements</p></article>
@@ -138,7 +157,7 @@
 
     <section class="section-band" id="experience" aria-labelledby="experience-title">
       <div class="shell page-section split-section">
-        <div><h2 id="experience-title">Leadership and experience</h2></div>
+        <div><span class="section-index" aria-hidden="true">04</span><h2 id="experience-title">Leadership and experience</h2></div>
         <div class="timeline">
           <article>
             <p class="eyebrow">RUBI / Oct 2025 – Present</p>
@@ -161,7 +180,7 @@
 
     <section class="shell page-section cv-section" id="cv" aria-labelledby="cv-title">
       <div class="cv-panel">
-        <div><h2 id="cv-title">Curriculum vitae</h2><p>Education, engineering experience and technical skills in a one-page PDF.</p></div>
+        <div><span class="section-index" aria-hidden="true">05</span><h2 id="cv-title">Curriculum vitae</h2><p>Education, engineering experience and technical skills in a one-page PDF.</p></div>
         <div class="actions">
           <a class="button button-secondary" href="assets/documents/miguel-oliveira-cv.pdf">Open PDF <span aria-hidden="true">↗</span></a>
           <a class="button button-primary" href="assets/documents/miguel-oliveira-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
@@ -171,7 +190,7 @@
 
     <section class="section-band contact-section" id="contact" aria-labelledby="contact-title">
       <div class="shell page-section split-section">
-        <div><h2 id="contact-title">Contact</h2></div>
+        <div><span class="section-index" aria-hidden="true">06</span><h2 id="contact-title">Contact</h2></div>
         <div class="section-content">
           <p class="lead">Get in touch about aerospace engineering opportunities or project collaborations.</p>
           <div class="contact-links">
