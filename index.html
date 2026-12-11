@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Miguel Oliveira, Aeronautical Engineering student at UBI and Avionics Team Lead at RUBI. Projects in flight electronics, systems architecture and aircraft design.">
+  <meta name="theme-color" content="#111214">
+  <title>Miguel Oliveira | Engineering Portfolio</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/drawings.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="shell header-layout">
+      <a class="wordmark" href="#home" aria-label="Miguel Oliveira, home"><span class="mark" aria-hidden="true">MO</span><span>Miguel Oliveira</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#cv">CV</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="hero-media">
+        <img src="assets/media/rocket-launch.jpg" alt="Illustrative image of a research rocket lifting off at dusk" fetchpriority="high">
+        <figcaption class="eyebrow">Illustrative launch image</figcaption>
+      </figure>
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Aeronautical Engineering Portfolio</p>
+          <h1 id="hero-title">Miguel Oliveira</h1>
+          <p class="hero-intro">Aeronautical Engineering student at Universidade da Beira Interior and Avionics Team Lead at RUBI.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="#cv">View CV <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell page-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Engineering projects</h2>
+        <p>Flight electronics, propulsion test instrumentation and model aircraft design.</p>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects by discipline" hidden>
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="project-grid">All projects</button>
+        <button type="button" data-filter="avionics" aria-pressed="false" aria-controls="project-grid">Avionics</button>
+        <button type="button" data-filter="electronics" aria-pressed="false" aria-controls="project-grid">Test electronics</button>
+        <button type="button" data-filter="aircraft" aria-pressed="false" aria-controls="project-grid">Aircraft design</button>
+        <span class="sr-only" data-filter-status role="status"></span>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <!-- NEW PROJECT: duplicate one article, replace its text and link, and add the corresponding HTML page in projects/. -->
+        <article class="project-card" data-category="avionics">
+          <a href="projects/rubi-avionics.html" aria-labelledby="project-avionics">
+            <div class="project-art" aria-hidden="true"><canvas data-drawing="architecture"></canvas></div>
+            <div class="project-copy">
+              <p class="eyebrow card-category">RUBI / Systems engineering</p>
+              <h3 id="project-avionics">RUBI Avionics System Architecture</h3>
+              <p>Flight sensing, power distribution and telemetry requirements for a student rocket.</p>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card" data-category="avionics">
+          <a href="projects/flight-computer.html" aria-labelledby="project-flight-computer">
+            <div class="project-art" aria-hidden="true"><canvas data-drawing="computer"></canvas></div>
+            <div class="project-copy">
+              <p class="eyebrow card-category">Embedded systems</p>
+              <h3 id="project-flight-computer">Custom Flight Computer</h3>
+              <p>Project scope and technical documentation pending.</p>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card" data-category="electronics">
+          <a href="projects/propulsion-pcb.html" aria-labelledby="project-pcb">
+            <div class="project-art" aria-hidden="true"><canvas data-drawing="pcb"></canvas></div>
+            <div class="project-copy">
+              <p class="eyebrow card-category">RUBI / Test electronics</p>
+              <h3 id="project-pcb">Custom Propulsion PCB</h3>
+              <p>Data acquisition and remote monitoring for propulsion static tests.</p>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="project-card" data-category="aircraft">
+          <a href="projects/dac-challenge.html" aria-labelledby="project-dac">
+            <div class="project-art" aria-hidden="true"><canvas data-drawing="airfoil"></canvas></div>
+            <div class="project-copy">
+              <p class="eyebrow card-category">Academic / Aircraft design</p>
+              <h3 id="project-dac">DAC Challenge</h3>
+              <p>Model aircraft design supported by airfoil comparison and parametric analysis.</p>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-band" id="about" aria-labelledby="about-title">
+      <div class="shell page-section split-section">
+        <div><h2 id="about-title">About me</h2><p class="about-location">Covilhã, Portugal</p></div>
+        <div class="section-content">
+          <p class="lead">I’m an Aeronautical Engineering student working on flight electronics and instrumentation at RUBI, a student rocketry team.</p>
+          <p>At Universidade da Beira Interior, I’ve used aerodynamic and parametric models to compare aircraft configurations. At RUBI, I lead three avionics team members and coordinate their PCB development work.</p>
+        </div>
+        <div class="strengths">
+          <h3>Engineering strengths</h3>
+          <dl class="strengths-list">
+            <div><dt>Team leadership</dt><dd>Assign technical responsibilities and mentor new members through Altium Designer workshops.</dd></div>
+            <div><dt>Systems thinking</dt><dd>Define requirements for flight sensing, power distribution and telemetry.</dd></div>
+            <div><dt>Design trade-offs</dt><dd>Compare airfoil performance and evaluate geometry, wing loading and mass in parametric models.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell page-section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head"><h2 id="skills-title">Technical skills</h2></div>
+      <div class="skills-grid">
+        <article class="skill"><h3>Electronics &amp; embedded systems</h3><p>PCB schematic design and development, STM32</p><ul class="tags"><li>KiCad</li><li>Altium Designer</li><li>C</li></ul></article>
+        <article class="skill"><h3>Systems engineering</h3><p>Flight sensing, power distribution and telemetry requirements</p></article>
+        <article class="skill"><h3>Computational engineering</h3><p>Parametric models for geometry, wing loading and mass budgets</p><ul class="tags"><li>Python</li><li>Excel</li></ul></article>
+        <article class="skill"><h3>CAD &amp; aerodynamics</h3><p>Model aircraft design and airfoil comparison</p><ul class="tags"><li>SolidWorks</li><li>XFLR5</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section-band" id="experience" aria-labelledby="experience-title">
+      <div class="shell page-section split-section">
+        <div><h2 id="experience-title">Leadership and experience</h2></div>
+        <div class="timeline">
+          <article>
+            <p class="eyebrow">RUBI / Oct 2025 – Present</p>
+            <h3>Avionics Team Lead</h3>
+            <p>I assign technical responsibilities to three team members, coordinate PCB development, manage the avionics budget and organise Altium Designer workshops to mentor new members in schematic design.</p>
+          </article>
+          <article>
+            <p class="eyebrow">RUBI / Mar 2025 – Present</p>
+            <h3>Propulsion Test Electronics</h3>
+            <p>PCB-based data acquisition and LoRa telemetry for propulsion test measurements.</p>
+          </article>
+          <article>
+            <p class="eyebrow">UBI / 2024 – Present</p>
+            <h3>Aeronautical Engineering</h3>
+            <p>Universidade da Beira Interior, Covilhã, Portugal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell page-section cv-section" id="cv" aria-labelledby="cv-title">
+      <div class="cv-panel">
+        <div><h2 id="cv-title">Curriculum vitae</h2><p>Education, engineering experience and technical skills in a one-page PDF.</p></div>
+        <div class="actions">
+          <a class="button button-secondary" href="assets/documents/miguel-oliveira-cv.pdf">Open PDF <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="assets/documents/miguel-oliveira-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell page-section split-section">
+        <div><h2 id="contact-title">Contact</h2></div>
+        <div class="section-content">
+          <p class="lead">Get in touch about aerospace engineering opportunities or project collaborations.</p>
+          <div class="contact-links">
+            <a data-email href="mailto:miguelgoliveira29@gmail.com">miguelgoliveira29@gmail.com <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/miguel-oliveira-398b75384/">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+          <button type="button" class="copy-button" data-copy-email hidden>Copy email address</button>
+          <span class="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-layout"><a class="wordmark" href="#home"><span class="mark" aria-hidden="true">MO</span><span>Miguel Oliveira</span></a><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
