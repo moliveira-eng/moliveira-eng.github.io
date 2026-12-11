@@ -50,7 +50,7 @@ To replace a decorative project card drawing on the homepage, edit the card’s 
 
 ### Change the homepage image
 
-Replace `assets/media/aircraft-sunset.jpg` or change the hero image path in `index.html`. Update the alternative text, caption and dimensions to match the replacement. Wide screens crop the image using `object-position` in the stylesheet. Portrait screens show the full width and blend the top and bottom edges into the surrounding colours, so the complete aircraft is visible.
+The hero in `index.html` points to a full-size image and a 768-pixel version for smaller screens. To change it, replace both files in `assets/media/` or update the `src` and `srcset` paths. If you have only one version of the new photograph, update `src` and remove `srcset` and `sizes`. Update the alternative text, caption and dimensions to match. Wide screens crop the image using `object-position` in the stylesheet. Portrait screens show the full width and blend the top and bottom edges into the surrounding colours, so the complete aircraft is visible.
 
 ### Replace the CV or contact details
 
